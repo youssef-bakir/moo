@@ -1,0 +1,31 @@
+﻿return_id,order_id,date,country,governorate,shipping_company,return_reason,penalty_fee_usd
+RET-501,ORD-1003,2026-10-24,Egypt,Giza,Mylerz,Size Issue,3.5
+RET-502,ORD-1006,2026-10-26,Saudi Arabia,Riyadh,Aramex,Customer Refused,8.5
+RET-503,ORD-1009,2026-10-07,Egypt,Giza,Mylerz,Delayed Delivery,3.5
+RET-504,ORD-1011,2026-10-26,Egypt,Alexandria,Bosta,Wrong Color,4.0
+RET-505,ORD-1015,2026-10-22,Egypt,Alexandria,Bosta,Customer Unreachable,4.0
+RET-506,ORD-1017,2026-10-08,Egypt,Mansoura,Bosta,Size Issue,4.0
+RET-507,ORD-1024,2026-10-01,UAE,Dubai,Aramex,Customer Refused,8.5
+RET-508,ORD-1028,2026-10-28,UAE,Abu Dhabi,SMSA,Delayed Delivery,8.0
+RET-509,ORD-1029,2026-10-04,Egypt,Giza,Mylerz,Wrong Color,3.5
+RET-510,ORD-1030,2026-10-11,Saudi Arabia,Dammam,DHL,Customer Unreachable,10.0
+RET-511,ORD-1032,2026-10-10,Egypt,Giza,Mylerz,Size Issue,3.5
+RET-512,ORD-1042,2026-10-28,Egypt,Cairo,Bosta,Customer Refused,4.0
+RET-513,ORD-1043,2026-10-02,Egypt,Cairo,Bosta,Delayed Delivery,4.0
+RET-514,ORD-1046,2026-10-27,Egypt,Cairo,Bosta,Wrong Color,4.0
+RET-515,ORD-1075,2026-10-15,Saudi Arabia,Riyadh,Aramex,Customer Unreachable,8.5
+RET-516,ORD-1076,2026-10-16,Saudi Arabia,Jeddah,Aramex,Size Issue,8.5
+RET-517,ORD-1077,2026-10-17,Saudi Arabia,Dammam,DHL,Customer Refused,10.0
+RET-518,ORD-1078,2026-10-18,UAE,Dubai,Aramex,Delayed Delivery,8.5
+RET-519,ORD-1079,2026-10-19,UAE,Abu Dhabi,SMSA,Wrong Color,8.0
+RET-520,ORD-1080,2026-10-20,UAE,Sharjah,DHL,Customer Unreachable,10.0
+RET-521,ORD-1081,2026-10-21,Egypt,Cairo,Bosta,Size Issue,4.0
+RET-522,ORD-1082,2026-10-22,Egypt,Alexandria,Bosta,Customer Refused,4.0
+RET-523,ORD-1083,2026-10-23,Egypt,Giza,Mylerz,Delayed Delivery,3.5
+RET-524,ORD-1084,2026-10-24,Egypt,Mansoura,Bosta,Wrong Color,4.0
+RET-525,ORD-1085,2026-10-25,Saudi Arabia,Riyadh,Aramex,Customer Unreachable,8.5
+RET-526,ORD-1086,2026-10-26,Saudi Arabia,Jeddah,Aramex,Size Issue,8.5
+RET-527,ORD-1087,2026-10-27,Saudi Arabia,Dammam,DHL,Customer Refused,10.0
+RET-528,ORD-1088,2026-10-28,UAE,Dubai,Aramex,Delayed Delivery,8.5
+RET-529,ORD-1089,2026-10-01,UAE,Abu Dhabi,SMSA,Wrong Color,8.0
+RET-530,ORD-1090,2026-10-02,UAE,Sharjah,DHL,Customer Unreachable,10.0

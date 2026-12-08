@@ -1,0 +1,56 @@
+﻿order_id,date,country,governorate,product,shipping_company,quantity,unit_price_usd,shipping_cost_usd,gross_revenue_usd,net_profit_usd,status
+ORD-1001,2026-10-15,Saudi Arabia,Dammam,Satin Sleepwear Set,DHL,1,50.0,13.0,50.0,9.5,Delivered
+ORD-1002,2026-10-07,UAE,Dubai,Linen House Dress,Aramex,1,42.0,14.0,42.0,4.9,Delivered
+ORD-1003,2026-10-24,Egypt,Giza,Velvet Pajama Set,Mylerz,3,55.0,5.0,165.0,-5.0,Returned
+ORD-1004,2026-10-21,Egypt,Mansoura,Velvet Pajama Set,Bosta,2,55.0,7.0,110.0,42.5,Delivered
+ORD-1005,2026-10-06,UAE,Dubai,Satin Sleepwear Set,Aramex,2,50.0,14.0,100.0,31.0,Delivered
+ORD-1006,2026-10-26,Saudi Arabia,Riyadh,Silk Homewear Set,Aramex,4,45.0,12.0,180.0,-12.0,Returned
+ORD-1007,2026-10-27,UAE,Abu Dhabi,Silk Homewear Set,SMSA,3,45.0,14.0,135.0,46.75,Delivered
+ORD-1008,2026-10-20,Egypt,Giza,Satin Sleepwear Set,Mylerz,3,50.0,5.0,150.0,62.5,Delivered
+ORD-1009,2026-10-07,Egypt,Giza,Linen House Dress,Mylerz,3,42.0,5.0,126.0,-5.0,Returned
+ORD-1010,2026-10-25,UAE,Abu Dhabi,Cotton Lounge Robe,SMSA,4,60.0,14.0,240.0,94.0,Delivered
+ORD-1011,2026-10-26,Egypt,Alexandria,Cotton Lounge Robe,Bosta,1,60.0,6.0,60.0,-6.0,Returned
+ORD-1012,2026-10-15,Egypt,Alexandria,Satin Sleepwear Set,Bosta,4,50.0,6.0,200.0,84.0,Delivered
+ORD-1013,2026-10-08,Saudi Arabia,Dammam,Satin Sleepwear Set,DHL,1,50.0,13.0,50.0,9.5,Delivered
+ORD-1014,2026-10-08,Egypt,Cairo,Satin Sleepwear Set,Bosta,2,50.0,5.0,100.0,40.0,Delivered
+ORD-1015,2026-10-22,Egypt,Alexandria,Cotton Lounge Robe,Bosta,4,60.0,6.0,240.0,-6.0,Returned
+ORD-1016,2026-10-02,Egypt,Alexandria,Cotton Lounge Robe,Bosta,4,60.0,6.0,240.0,102.0,Delivered
+ORD-1017,2026-10-08,Egypt,Mansoura,Satin Sleepwear Set,Bosta,1,50.0,7.0,50.0,-7.0,Returned
+ORD-1018,2026-10-26,Egypt,Alexandria,Linen House Dress,Bosta,4,42.0,6.0,168.0,69.6,Delivered
+ORD-1019,2026-10-13,UAE,Abu Dhabi,Linen House Dress,SMSA,3,42.0,14.0,126.0,42.7,Delivered
+ORD-1020,2026-10-01,UAE,Abu Dhabi,Silk Homewear Set,SMSA,4,45.0,14.0,180.0,67.0,Delivered
+ORD-1021,2026-10-17,UAE,Dubai,Velvet Pajama Set,Aramex,3,55.0,14.0,165.0,60.25,Delivered
+ORD-1022,2026-10-05,Egypt,Giza,Silk Homewear Set,Mylerz,3,45.0,5.0,135.0,55.75,Delivered
+ORD-1023,2026-10-28,Saudi Arabia,Dammam,Cotton Lounge Robe,DHL,1,60.0,13.0,60.0,14.0,Delivered
+ORD-1024,2026-10-01,UAE,Dubai,Satin Sleepwear Set,Aramex,2,50.0,14.0,100.0,-14.0,Returned
+ORD-1025,2026-10-22,Egypt,Giza,Satin Sleepwear Set,Mylerz,4,50.0,5.0,200.0,85.0,Delivered
+ORD-1026,2026-10-05,Egypt,Giza,Silk Homewear Set,Mylerz,3,45.0,5.0,135.0,55.75,Delivered
+ORD-1027,2026-10-23,Egypt,Cairo,Linen House Dress,Bosta,2,42.0,5.0,84.0,32.8,Delivered
+ORD-1028,2026-10-28,UAE,Abu Dhabi,Cotton Lounge Robe,SMSA,2,60.0,14.0,120.0,-14.0,Returned
+ORD-1029,2026-10-04,Egypt,Giza,Silk Homewear Set,Mylerz,4,45.0,5.0,180.0,-5.0,Returned
+ORD-1030,2026-10-11,Saudi Arabia,Dammam,Linen House Dress,DHL,3,42.0,13.0,126.0,-13.0,Returned
+ORD-1031,2026-10-07,Egypt,Mansoura,Linen House Dress,Bosta,4,42.0,7.0,168.0,68.6,Delivered
+ORD-1032,2026-10-10,Egypt,Giza,Satin Sleepwear Set,Mylerz,2,50.0,5.0,100.0,-5.0,Returned
+ORD-1033,2026-10-28,UAE,Abu Dhabi,Linen House Dress,SMSA,2,42.0,14.0,84.0,23.8,Delivered
+ORD-1034,2026-10-26,Egypt,Mansoura,Velvet Pajama Set,Bosta,4,55.0,7.0,220.0,92.0,Delivered
+ORD-1035,2026-10-25,UAE,Abu Dhabi,Silk Homewear Set,SMSA,1,45.0,14.0,45.0,6.25,Delivered
+ORD-1036,2026-10-09,UAE,Abu Dhabi,Satin Sleepwear Set,SMSA,1,50.0,14.0,50.0,8.5,Delivered
+ORD-1037,2026-10-05,Saudi Arabia,Dammam,Velvet Pajama Set,DHL,1,55.0,13.0,55.0,11.75,Delivered
+ORD-1038,2026-10-24,Egypt,Giza,Cotton Lounge Robe,Mylerz,4,60.0,5.0,240.0,103.0,Delivered
+ORD-1039,2026-10-17,Saudi Arabia,Jeddah,Silk Homewear Set,Aramex,4,45.0,12.0,180.0,69.0,Delivered
+ORD-1040,2026-10-07,UAE,Sharjah,Satin Sleepwear Set,DHL,4,50.0,14.0,200.0,76.0,Delivered
+ORD-1041,2026-10-17,Egypt,Giza,Silk Homewear Set,Mylerz,1,45.0,5.0,45.0,15.25,Delivered
+ORD-1042,2026-10-28,Egypt,Cairo,Cotton Lounge Robe,Bosta,2,60.0,5.0,120.0,-5.0,Returned
+ORD-1043,2026-10-02,Egypt,Cairo,Silk Homewear Set,Bosta,3,45.0,5.0,135.0,-5.0,Returned
+ORD-1044,2026-10-11,UAE,Sharjah,Satin Sleepwear Set,DHL,3,50.0,14.0,150.0,53.5,Delivered
+ORD-1045,2026-10-02,Egypt,Cairo,Linen House Dress,Bosta,4,42.0,5.0,168.0,70.6,Delivered
+ORD-1046,2026-10-27,Egypt,Cairo,Silk Homewear Set,Bosta,4,45.0,5.0,180.0,-5.0,Returned
+ORD-1047,2026-10-27,Egypt,Giza,Satin Sleepwear Set,Mylerz,4,50.0,5.0,200.0,85.0,Delivered
+ORD-1048,2026-10-19,Egypt,Giza,Cotton Lounge Robe,Mylerz,3,60.0,5.0,180.0,76.0,Delivered
+ORD-1049,2026-10-01,Saudi Arabia,Dammam,Satin Sleepwear Set,DHL,1,50.0,13.0,50.0,9.5,Delivered
+ORD-1050,2026-10-28,UAE,Dubai,Silk Homewear Set,Aramex,3,45.0,14.0,135.0,46.75,Delivered
+ORD-1051,2026-10-10,UAE,Abu Dhabi,Cotton Lounge Robe,SMSA,3,60.0,14.0,180.0,67.0,Delivered
+ORD-1052,2026-10-26,Saudi Arabia,Dammam,Satin Sleepwear Set,DHL,4,50.0,13.0,200.0,77.0,Delivered
+ORD-1053,2026-10-02,Egypt,Mansoura,Satin Sleepwear Set,Bosta,1,50.0,7.0,50.0,15.5,Delivered
+ORD-1054,2026-10-27,Saudi Arabia,Riyadh,Linen House Dress,Aramex,4,42.0,12.0,168.0,63.6,Delivered
+ORD-1055,2026-10-16,UAE,Abu Dhabi,Velvet Pajama Set,SMSA,3,55.0,14.0,165.0,60.25,Delivered
